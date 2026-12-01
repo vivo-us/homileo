@@ -5,7 +5,7 @@ Guidance for Claude Code when working in this repository.
 ## Project Overview
 
 **Homileo** (`homileo`; Greek *homileō*, "to converse") is a generic chat service for apps built on
-[tereo](https://github.com/tereo-io/tereo). It owns the hard parts of chat — spaces, sessions,
+[tereo](https://github.com/vivo-us/tereo). It owns the hard parts of chat — spaces, sessions,
 messages, threads, reactions, mentions, read state, attachments, presence, search, realtime
 delivery and catch-up — so an app extends it with its own data instead of rebuilding them. It stays
 generic: app-specific features are the test of its public API, never special cases inside it.
@@ -154,5 +154,5 @@ route and `backend` before changing a mutation.
 - Do not write an event or outbox row outside the mutation's transaction, or after commit.
 - Do not reach tereo except through `@tereo-io/sdk`, and do not add foreign keys into its tables.
 - Do not add external API integrations here. They belong in
-  [dianemo-plugins](https://github.com/dianemo/dianemo-plugins).
+  [dianemo-plugins](https://github.com/vivo-us/dianemo-plugins).
 - Do not use `git stash` (shared refs across worktrees have swapped work before).

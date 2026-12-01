@@ -249,7 +249,7 @@ roles) is generated: `npm run tereo:provisioning` in `packages/homileo`.
 - Never use `any` — `unknown` and narrow
 - Never add app-specific behaviour (a support queue, a bot's logic) — apps extend Homileo through
   its public API and provisioning documents
-- Never add external API integrations (they belong in [dianemo-plugins](https://github.com/dianemo/dianemo-plugins))
+- Never add external API integrations (they belong in [dianemo-plugins](https://github.com/vivo-us/dianemo-plugins))
 
 ## Additional Resources
 

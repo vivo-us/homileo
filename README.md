@@ -6,7 +6,7 @@
 
 **ὁμιλέω** — *to converse, to talk together.*
 
-A generic chat service for apps built on [tereo](https://github.com/tereo-io/tereo). Homileo owns
+A generic chat service for apps built on [tereo](https://github.com/vivo-us/tereo). Homileo owns
 the hard parts of chat — spaces, sessions, messages, threads, reactions, mentions, read state,
 attachments, presence, search, realtime delivery and catch-up — so an app can extend it with its
 own data instead of rebuilding them.
