@@ -33,12 +33,12 @@
   "license": "Apache-2.0",
   "repository": {
     "type": "git",
-    "url": "git+https://github.com/homileo-io/homileo.git",
+    "url": "git+https://github.com/vivo-us/homileo.git",
     "directory": "packages/homileo-sdk"
   },
-  "homepage": "https://github.com/homileo-io/homileo/tree/master/packages/homileo-sdk#readme",
+  "homepage": "https://github.com/vivo-us/homileo/tree/master/packages/homileo-sdk#readme",
   "bugs": {
-    "url": "https://github.com/homileo-io/homileo/issues"
+    "url": "https://github.com/vivo-us/homileo/issues"
   },
   "publishConfig": {
     "access": "public"

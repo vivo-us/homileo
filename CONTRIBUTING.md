@@ -36,7 +36,7 @@ Open the pull request against `master` and fill in the template.
 - **App-specific chat features** (a support queue, a bot's behaviour) belong in the app, built on
   Homileo's public API. Homileo has no special cases for any app.
 - **Integrations with external APIs** belong in
-  [dianemo-plugins](https://github.com/dianemo/dianemo-plugins).
+  [dianemo-plugins](https://github.com/vivo-us/dianemo-plugins).
 - **Auth, file storage, webhooks, notifications and audit** belong to tereo; Homileo reaches them
   only through `@tereo-io/sdk`.
-- **UI primitives** come from [`@kosmeo-ui/react`](https://github.com/kosmeo-ui/kosmeo-ui).
+- **UI primitives** come from [`@kosmeo-ui/react`](https://github.com/vivo-us/kosmeo-ui).

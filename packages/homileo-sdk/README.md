@@ -1,7 +1,7 @@
 # @homileo-io/sdk
 
-The contract of [Homileo](https://github.com/homileo-io/homileo), a chat service for apps built on
-[tereo](https://github.com/tereo-io/tereo):
+The contract of [Homileo](https://github.com/vivo-us/homileo), a chat service for apps built on
+[tereo](https://github.com/vivo-us/tereo):
 
 - **Event registry**: `EVENT_TYPES`, with one payload schema per event (`message.created`,
   `space.updated` and so on), plus the envelope that sockets and `GET /v1/sync` deliver.
